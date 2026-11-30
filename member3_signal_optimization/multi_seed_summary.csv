@@ -1,0 +1,4 @@
+controller,runs,mean_simulation_seconds,mean_steps,mean_vehicles_departed,mean_vehicles_arrived,mean_unfinished_expected,mean_avg_inbound_queue_vehicles,mean_estimated_stopped_vehicle_steps_per_arrival,mean_adaptive_green_decisions,mean_rl_decisions,mean_emergency_priority_decisions,mean_starvation_prevention_decisions
+fixed,1,500.0,500.0,219.0,143.0,76.0,28.174,98.51,0.0,0.0,0.0,0.0
+adaptive,1,500.0,500.0,219.0,158.0,61.0,21.624,68.43,16.0,0.0,2.0,12.0
+rl,1,500.0,500.0,200.0,105.0,114.0,46.792,222.819,0.0,22.0,2.0,0.0

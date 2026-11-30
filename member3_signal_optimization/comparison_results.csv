@@ -1,3 +1,4 @@
-controller,source,simulation_seconds,steps,vehicles_departed,vehicles_arrived,unfinished_expected,avg_inbound_queue_vehicles,estimated_stopped_vehicle_steps_per_arrival,adaptive_green_decisions,emergency_priority_decisions,starvation_prevention_decisions
-fixed,sumo,1500.0,1500,713,565,2726,101.147,268.533,0,0,0
-adaptive,sumo,1500.0,1500,730,586,2637,100.926,258.343,39,1,35
+controller,source,simulation_seconds,steps,vehicles_departed,vehicles_arrived,unfinished_expected,avg_inbound_queue_vehicles,estimated_stopped_vehicle_steps_per_arrival,adaptive_green_decisions,rl_decisions,emergency_priority_decisions,starvation_prevention_decisions,seed
+fixed,sumo,500.0,500,219,143,76,28.174,98.51,0,0,0,0,42
+adaptive,sumo,500.0,500,219,158,61,21.624,68.43,16,0,2,12,42
+rl,sumo,500.0,500,200,105,114,46.792,222.819,0,22,2,0,42
