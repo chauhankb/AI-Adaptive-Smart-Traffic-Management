@@ -84,18 +84,15 @@ def choose_next_approach(
 ) -> tuple[str, bool]:
     """Choose next approach with emergency priority and starvation prevention.
 
-    Emergency priority is served at most once consecutively if any non-emergency
-    approach has reached the max-red-wait threshold. Otherwise, overdue approaches
-    are served first (oldest first); remaining ties are broken by demand and stable
-    N/S/E/W order.
+    Any active emergency approach always wins over starvation prevention. Only when
+    no emergency is waiting are overdue approaches served first; remaining ties are
+    broken by demand and stable N/S/E/W order.
     """
     overdue = [
         a for a in APPROACH_ORDER
         if now - last_served[a] >= max_red_wait
     ]
-    if emergency_approaches and not (
-        previous_emergency_service and overdue
-    ):
+    if emergency_approaches:
         # If multiple emergency approaches are waiting, choose the oldest waiting one.
         selected = max(emergency_approaches, key=lambda a: (now - last_served[a], -APPROACH_ORDER.index(a)))
         return selected, True

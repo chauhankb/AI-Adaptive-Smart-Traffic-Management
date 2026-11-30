@@ -1,0 +1,2 @@
+episode,simulation_seconds,steps,vehicles_arrived,decisions,total_reward,avg_queue_per_step
+1,1500.0,1500,487,66,-23057.13,69.248

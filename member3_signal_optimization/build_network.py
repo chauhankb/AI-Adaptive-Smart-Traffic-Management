@@ -3,6 +3,7 @@ from pathlib import Path
 import os
 import shutil
 import subprocess
+import random
 
 HERE = Path(__file__).resolve().parent
 
@@ -22,23 +23,21 @@ def find_sumo_binary(name: str) -> str:
 
 
 
-def write_routes(path: Path) -> None:
-    """Write identical demand for both controllers, including emergency vehicles."""
+def write_routes(path: Path, seed: int = 42, duration: int = 1800) -> None:
+    """Generate randomized, reproducible traffic demand for a SUMO seed.
+
+    The same seed produces the same demand file, allowing fair controller
+    comparisons. Different seeds create different arrival times, movements,
+    directions and emergency-vehicle departures.
+    """
+    rng = random.Random(seed)
     approaches = {
         "N": {"right": "inN outW", "straight": "inN outS", "left": "inN outE"},
         "S": {"right": "inS outE", "straight": "inS outN", "left": "inS outW"},
         "E": {"right": "inE outN", "straight": "inE outW", "left": "inE outS"},
         "W": {"right": "inW outS", "straight": "inW outE", "left": "inW outN"},
     }
-
-    intervals = [
-        (0, 300, {"N": 720, "S": 720, "E": 300, "W": 300}),
-        (300, 600, {"N": 300, "S": 300, "E": 720, "W": 720}),
-        (600, 900, {"N": 600, "S": 600, "E": 360, "W": 360}),
-    ]
-
-    shares = {"straight": 0.60, "left": 0.20, "right": 0.20}
-
+    shares = (("straight", 0.60), ("left", 0.20), ("right", 0.20))
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         "<routes>",
@@ -46,46 +45,73 @@ def write_routes(path: Path) -> None:
         '    <vType id="emergency" vClass="emergency" accel="3.0" decel="6.0" sigma="0.2" length="5.5" minGap="2.5" maxSpeed="16.67" speedFactor="1.0"/>',
     ]
 
-    # Define all routes before vehicles and flows.
+    # Define every route before individual trips.
     for approach, movements in approaches.items():
         for movement, edges in movements.items():
             lines.append(f'    <route id="r_{approach}_{movement}" edges="{edges}"/>')
 
-    # Sort traffic flows and emergency vehicles by their start/departure time.
-    # This prevents emergency vehicles from appearing after later-starting flows.
-    events = []
+    # Generate a variable number of vehicles in 5-minute demand windows.
+    # Randomized direction rates permit changing/uneven demand over time.
+    vehicle_events = []
+    vehicle_counter = 0
+    window = 300
+    for window_start in range(0, duration, window):
+        window_end = min(duration, window_start + window)
+        # Each direction receives a randomized demand profile, in vehicles/hour.
+        rates = {
+            approach: rng.randint(220, 760)
+            for approach in ("N", "S", "E", "W")
+        }
+        for approach, rate in rates.items():
+            expected_count = rate * (window_end - window_start) / 3600.0
+            count = int(expected_count)
+            if rng.random() < (expected_count - count):
+                count += 1
+            times = sorted(
+                rng.uniform(window_start, max(window_start + 0.01, window_end - 0.01))
+                for _ in range(count)
+            )
+            movement_names = [name for name, _ in shares]
+            movement_weights = [weight for _, weight in shares]
+            for depart in times:
+                movement = rng.choices(movement_names, weights=movement_weights, k=1)[0]
+                vehicle_counter += 1
+                vehicle_events.append((
+                    depart, 0,
+                    f'    <vehicle id="car_{vehicle_counter:05d}" type="car" '
+                    f'route="r_{approach}_{movement}" depart="{depart:.2f}" '
+                    f'departLane="best" departSpeed="max"/>'
+                ))
 
-    for interval_index, (begin, end, rates) in enumerate(intervals, start=1):
-        flow_lines = [
-            f'    <flow id="flow_{approach}_{movement}_{interval_index}" type="car" '
-            f'route="r_{approach}_{movement}" begin="{begin}" end="{end}" '
-            f'vehsPerHour="{round(total_rate * share)}" '
-            f'departLane="best" departSpeed="max"/>'
-            for approach, total_rate in rates.items()
-            for movement, share in shares.items()
-        ]
-
-        events.append((begin, 0, flow_lines))
-
-    emergency_vehicles = [
-        (80, '    <vehicle id="ambulance_N_1" type="emergency" route="r_N_straight" depart="80" departLane="best" departSpeed="max"/>'),
-        (390, '    <vehicle id="firetruck_E_1" type="emergency" route="r_E_straight" depart="390" departLane="best" departSpeed="max"/>'),
-        (680, '    <vehicle id="ambulance_W_1" type="emergency" route="r_W_right" depart="680" departLane="best" departSpeed="max"/>'),
+    # Ensure several emergency vehicles are present even in a short GUI demo.
+    # Their arrival times and approaches are deterministic so the visual alert
+    # can be demonstrated; ordinary traffic remains randomized by seed.
+    emergency_schedule = [
+        (30.0, "N", "straight"),
+        (300.0, "E", "straight"),
+        (600.0, "S", "left"),
+        (900.0, "W", "right"),
     ]
+    for index, (depart, approach, movement) in enumerate(emergency_schedule, start=1):
+        if depart >= duration - 5:
+            continue
+        emergency_id = f"emergency_{index:02d}_{approach}"
+        vehicle_events.append((
+            depart, 1,
+            f'    <vehicle id="{emergency_id}" type="emergency" '
+            f'route="r_{approach}_{movement}" depart="{depart:.2f}" '
+            f'departLane="best" departSpeed="max"/> '
+        ))
 
-    for depart, vehicle_line in emergency_vehicles:
-        events.append((depart, 1, [vehicle_line]))
-
-    for event_time, _, event_lines in sorted(events, key=lambda event: (event[0], event[1])):
-        lines.append(f"    <!-- Traffic event at {event_time}s -->")
-        lines.extend(event_lines)
+    for depart, _, line in sorted(vehicle_events, key=lambda item: (item[0], item[1])):
+        lines.append(f'    <!-- Randomized departure at {depart:.2f}s -->')
+        lines.append(line)
 
     lines.append("</routes>")
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
-
-def build_network():
+def build_network(seed: int = 42, duration: int = 1800):
     netconvert = find_sumo_binary("netconvert")
     net = HERE / "four_way.net.xml"
     routes = HERE / "traffic_demand.rou.xml"
@@ -101,8 +127,8 @@ def build_network():
     ]
     print("Building four-way signalized intersection...")
     subprocess.run(command, check=True)
-    write_routes(routes)
-    print(f"Network: {net}\nDemand:  {routes}")
+    write_routes(routes, seed=seed, duration=duration)
+    print(f"Network: {net}\nDemand:  {routes}\nTraffic seed: {seed}, duration: {duration}s")
     return net, routes
 
 

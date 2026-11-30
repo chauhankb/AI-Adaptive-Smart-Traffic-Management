@@ -1,0 +1,58 @@
+episode,time_s,state,direction,green_s,reward,next_state,emergency_override,reason
+1,34.0,0000,S,20,-0.7,1010,0,Q-learning selected action
+1,53.0,1010,N,15,-5.067,0011,1,Emergency override
+1,72.0,0011,N,15,-10.2,0021,1,Emergency override
+1,86.0,0021,E,10,-9.3,1002,0,Q-learning selected action
+1,110.0,1002,N,20,-16.65,0122,0,Q-learning selected action
+1,144.0,0122,E,30,-22.1,1202,0,Q-learning selected action
+1,178.0,1202,W,30,-19.8,1210,0,Q-learning selected action
+1,192.0,1210,S,10,-19.4,1022,0,Q-learning selected action
+1,206.0,1022,N,10,-25.2,0222,0,Q-learning selected action
+1,240.0,0222,E,30,-26.7,1202,0,Q-learning selected action
+1,274.0,1202,W,30,-24.0,2210,0,Q-learning selected action
+1,298.0,2210,S,20,-26.15,2021,0,Q-learning selected action
+1,312.0,2021,W,10,-31.6,2220,0,Q-learning selected action
+1,331.0,2220,E,15,-34.333,2212,1,Emergency override
+1,350.0,2212,E,15,-37.067,2202,1,Emergency override
+1,369.0,2202,E,15,-46.467,2202,1,Emergency override
+1,393.0,2202,S,20,-48.6,2022,0,Q-learning selected action
+1,427.0,2022,N,30,-48.0,2122,0,Q-learning selected action
+1,451.0,2122,E,20,-41.2,2202,0,Q-learning selected action
+1,485.0,2202,N,30,-49.2,0222,0,Q-learning selected action
+1,519.0,0222,E,30,-51.233,2202,0,Q-learning selected action
+1,553.0,2202,S,30,-57.933,2012,0,Q-learning selected action
+1,577.0,2012,S,20,-68.1,2022,0,Q-learning selected action
+1,611.0,2022,N,30,-67.567,1122,0,Q-learning selected action
+1,630.0,1122,S,15,-61.067,2022,1,Emergency override
+1,664.0,2022,N,30,-71.333,0222,0,Q-learning selected action
+1,698.0,0222,E,30,-73.8,2212,0,Q-learning selected action
+1,732.0,2212,S,30,-76.967,2022,0,Q-learning selected action
+1,766.0,2022,N,30,-81.267,1222,0,Q-learning selected action
+1,800.0,1222,S,30,-84.133,2022,0,Q-learning selected action
+1,834.0,2022,N,30,-95.333,1222,0,Q-learning selected action
+1,858.0,1222,S,20,-87.2,2022,0,Q-learning selected action
+1,892.0,2022,N,30,-93.567,0222,0,Q-learning selected action
+1,926.0,0222,E,30,-89.167,2222,0,Q-learning selected action
+1,940.0,2222,E,10,-77.5,2202,0,Q-learning selected action
+1,974.0,2202,S,30,-75.333,2022,0,Q-learning selected action
+1,1008.0,2022,N,30,-86.033,0222,0,Q-learning selected action
+1,1042.0,0222,E,30,-86.3,2222,0,Q-learning selected action
+1,1056.0,2222,E,10,-72.7,2202,0,Q-learning selected action
+1,1090.0,2202,S,30,-70.6,2022,0,Q-learning selected action
+1,1124.0,2022,E,30,-80.367,2222,0,Q-learning selected action
+1,1138.0,2222,E,10,-81.1,2212,0,Q-learning selected action
+1,1152.0,2212,W,10,-78.9,2222,0,Q-learning selected action
+1,1166.0,2222,E,10,-75.4,2222,0,Q-learning selected action
+1,1180.0,2222,E,10,-74.9,2222,0,Q-learning selected action
+1,1194.0,2222,E,10,-75.8,2212,0,Q-learning selected action
+1,1228.0,2212,E,30,-93.3,2202,0,Q-learning selected action
+1,1262.0,2202,S,30,-102.267,2222,0,Q-learning selected action
+1,1276.0,2222,E,10,-103.6,2222,0,Q-learning selected action
+1,1290.0,2222,E,10,-104.7,2222,0,Q-learning selected action
+1,1324.0,2222,S,30,-101.567,2122,0,Q-learning selected action
+1,1358.0,2122,W,30,-101.033,2222,0,Q-learning selected action
+1,1392.0,2222,S,30,-91.9,2022,0,Q-learning selected action
+1,1426.0,2022,N,30,-101.3,2222,0,Q-learning selected action
+1,1460.0,2222,S,30,-93.933,2022,0,Q-learning selected action
+1,1484.0,2022,S,20,-109.2,2022,0,Q-learning selected action
+1,1500.0,2022,E,30,-112.0,2122,0,Q-learning selected action

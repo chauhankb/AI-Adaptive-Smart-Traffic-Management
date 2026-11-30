@@ -1,29 +1,32 @@
-# Member 3 — Emergency-Aware Adaptive Signals (SUMO)
+# Three-controller SUMO comparison
 
-Features:
-- Normal cars plus explicit ambulance/fire-truck test vehicles.
-- Left, straight, and right routes from all four approaches.
-- Adaptive mode prioritizes an active emergency vehicle's inbound approach.
-- Starvation protection: approaches waiting at least 90 seconds are scheduled,
-  with emergency priority capped when a non-emergency approach is overdue.
-- Yellow (3s) and all-red (1s) intervals between served approaches.
-- Fixed-time baseline uses 30s green and a cyclic N → S → E → W order.
+## Files
+- `run_comparison.py`: updated runner comparing FIXED, ADAPTIVE, and RL.
+- `rl_agent.py`: Q-learning agent module used by the runner.
 
-## Windows PowerShell
+## Install
+Copy `run_comparison.py` into `member3_signal_optimization/`, replacing the old runner.
+Ensure your existing `rl_agent.py` and trained `q_table.json` are in that same folder.
+Keep all other project files and folders unchanged.
+
+## Run
+From the project root:
 ```powershell
-$env:SUMO_HOME = "C:\Program Files (x86)\SUMO"
-$env:Path += ";C:\Program Files (x86)\SUMO\bin"
-$env:PYTHONPATH += ";C:\Program Files (x86)\SUMO\tools"
-python .\member3_signal_optimization\run_comparison.py
-python .\member3_signal_optimization\run_comparison.py --gui
+python .\member3_signal_optimization\run_comparison.py --seed 42
 ```
 
-Outputs:
+For GUI:
+```powershell
+python .\member3_signal_optimization\run_comparison.py --seed 42 --gui
+```
+
+If the Q-table is in a different location:
+```powershell
+python .\member3_signal_optimization\run_comparison.py --q-table "C:\path\to\q_table.json"
+```
+
+The script runs the fixed, rule-based adaptive, and greedy Q-learning controllers sequentially on the same network, route demand, seed, and duration cap. Outputs are written beside the runner:
 - `comparison_results.csv`
 - `green_decisions.csv`
 
-The explicit emergency vehicles are synthetic test vehicles. This is a
-simulation prototype, not a certified traffic controller. SUMO's vehicle class
-does not itself change a traffic light: TraCI detects the emergency type and
-the adaptive controller selects its approach at the next safe phase transition.
-Check route validity, signal states, and CSV outputs after running.
+This is an experimental comparison. Do not claim RL is better unless the measured results support that conclusion. The runner was syntax-checked, but must be executed on the user's machine to verify local SUMO/network integration.

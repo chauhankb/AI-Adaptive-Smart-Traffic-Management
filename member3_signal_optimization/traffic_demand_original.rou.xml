@@ -1,0 +1,1489 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+    <vType id="car" vClass="passenger" accel="2.6" decel="4.5" sigma="0.5" length="5" minGap="2.5" maxSpeed="13.89" speedFactor="1.0"/>
+    <vType id="emergency" vClass="emergency" accel="3.0" decel="6.0" sigma="0.2" length="5.5" minGap="2.5" maxSpeed="16.67" speedFactor="1.0"/>
+    <route id="r_N_right" edges="inN outW"/>
+    <route id="r_N_straight" edges="inN outS"/>
+    <route id="r_N_left" edges="inN outE"/>
+    <route id="r_S_right" edges="inS outE"/>
+    <route id="r_S_straight" edges="inS outN"/>
+    <route id="r_S_left" edges="inS outW"/>
+    <route id="r_E_right" edges="inE outN"/>
+    <route id="r_E_straight" edges="inE outW"/>
+    <route id="r_E_left" edges="inE outS"/>
+    <route id="r_W_right" edges="inW outS"/>
+    <route id="r_W_straight" edges="inW outE"/>
+    <route id="r_W_left" edges="inW outN"/>
+    <!-- Randomized departure at 0.17s -->
+    <vehicle id="car_00049" type="car" route="r_E_straight" depart="0.17" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1.95s -->
+    <vehicle id="car_00001" type="car" route="r_N_straight" depart="1.95" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 5.84s -->
+    <vehicle id="car_00050" type="car" route="r_E_straight" depart="5.84" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 7.96s -->
+    <vehicle id="car_00002" type="car" route="r_N_right" depart="7.96" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 8.94s -->
+    <vehicle id="car_00003" type="car" route="r_N_straight" depart="8.94" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 9.63s -->
+    <vehicle id="car_00029" type="car" route="r_S_straight" depart="9.63" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 15.18s -->
+    <vehicle id="car_00091" type="car" route="r_W_straight" depart="15.18" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 17.15s -->
+    <vehicle id="car_00092" type="car" route="r_W_right" depart="17.15" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 17.38s -->
+    <vehicle id="car_00051" type="car" route="r_E_straight" depart="17.38" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 17.59s -->
+    <vehicle id="car_00093" type="car" route="r_W_straight" depart="17.59" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 20.76s -->
+    <vehicle id="car_00052" type="car" route="r_E_left" depart="20.76" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 25.70s -->
+    <vehicle id="car_00053" type="car" route="r_E_straight" depart="25.70" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 26.08s -->
+    <vehicle id="car_00004" type="car" route="r_N_straight" depart="26.08" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 27.82s -->
+    <vehicle id="car_00005" type="car" route="r_N_right" depart="27.82" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 29.01s -->
+    <vehicle id="car_00006" type="car" route="r_N_left" depart="29.01" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 30.00s -->
+    <vehicle id="emergency_01_N" type="emergency" route="r_N_straight" depart="30.00" departLane="best" departSpeed="max"/> 
+    <!-- Randomized departure at 33.46s -->
+    <vehicle id="car_00054" type="car" route="r_E_straight" depart="33.46" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 38.52s -->
+    <vehicle id="car_00055" type="car" route="r_E_right" depart="38.52" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 45.85s -->
+    <vehicle id="car_00056" type="car" route="r_E_left" depart="45.85" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 46.44s -->
+    <vehicle id="car_00094" type="car" route="r_W_right" depart="46.44" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 46.64s -->
+    <vehicle id="car_00007" type="car" route="r_N_right" depart="46.64" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 49.89s -->
+    <vehicle id="car_00095" type="car" route="r_W_straight" depart="49.89" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 53.59s -->
+    <vehicle id="car_00057" type="car" route="r_E_straight" depart="53.59" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 57.06s -->
+    <vehicle id="car_00096" type="car" route="r_W_straight" depart="57.06" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 59.65s -->
+    <vehicle id="car_00008" type="car" route="r_N_straight" depart="59.65" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 63.29s -->
+    <vehicle id="car_00030" type="car" route="r_S_straight" depart="63.29" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 64.12s -->
+    <vehicle id="car_00097" type="car" route="r_W_straight" depart="64.12" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 65.59s -->
+    <vehicle id="car_00009" type="car" route="r_N_left" depart="65.59" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 66.13s -->
+    <vehicle id="car_00010" type="car" route="r_N_straight" depart="66.13" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 68.71s -->
+    <vehicle id="car_00031" type="car" route="r_S_right" depart="68.71" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 73.99s -->
+    <vehicle id="car_00032" type="car" route="r_S_straight" depart="73.99" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 74.59s -->
+    <vehicle id="car_00098" type="car" route="r_W_left" depart="74.59" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 74.94s -->
+    <vehicle id="car_00099" type="car" route="r_W_straight" depart="74.94" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 79.01s -->
+    <vehicle id="car_00058" type="car" route="r_E_straight" depart="79.01" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 79.46s -->
+    <vehicle id="car_00033" type="car" route="r_S_straight" depart="79.46" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 79.51s -->
+    <vehicle id="car_00059" type="car" route="r_E_straight" depart="79.51" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 79.56s -->
+    <vehicle id="car_00100" type="car" route="r_W_straight" depart="79.56" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 80.04s -->
+    <vehicle id="car_00060" type="car" route="r_E_straight" depart="80.04" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 80.32s -->
+    <vehicle id="car_00034" type="car" route="r_S_right" depart="80.32" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 83.56s -->
+    <vehicle id="car_00101" type="car" route="r_W_right" depart="83.56" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 89.01s -->
+    <vehicle id="car_00102" type="car" route="r_W_straight" depart="89.01" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 89.53s -->
+    <vehicle id="car_00061" type="car" route="r_E_straight" depart="89.53" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 92.25s -->
+    <vehicle id="car_00062" type="car" route="r_E_straight" depart="92.25" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 94.40s -->
+    <vehicle id="car_00035" type="car" route="r_S_straight" depart="94.40" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 94.63s -->
+    <vehicle id="car_00036" type="car" route="r_S_straight" depart="94.63" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 97.24s -->
+    <vehicle id="car_00063" type="car" route="r_E_straight" depart="97.24" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 100.97s -->
+    <vehicle id="car_00011" type="car" route="r_N_straight" depart="100.97" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 102.07s -->
+    <vehicle id="car_00012" type="car" route="r_N_straight" depart="102.07" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 113.69s -->
+    <vehicle id="car_00103" type="car" route="r_W_straight" depart="113.69" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 118.69s -->
+    <vehicle id="car_00037" type="car" route="r_S_straight" depart="118.69" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 120.31s -->
+    <vehicle id="car_00104" type="car" route="r_W_left" depart="120.31" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 126.56s -->
+    <vehicle id="car_00105" type="car" route="r_W_straight" depart="126.56" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 126.57s -->
+    <vehicle id="car_00013" type="car" route="r_N_straight" depart="126.57" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 126.90s -->
+    <vehicle id="car_00106" type="car" route="r_W_straight" depart="126.90" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 130.43s -->
+    <vehicle id="car_00064" type="car" route="r_E_straight" depart="130.43" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 132.93s -->
+    <vehicle id="car_00107" type="car" route="r_W_straight" depart="132.93" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 134.58s -->
+    <vehicle id="car_00108" type="car" route="r_W_right" depart="134.58" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 136.11s -->
+    <vehicle id="car_00065" type="car" route="r_E_straight" depart="136.11" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 136.50s -->
+    <vehicle id="car_00109" type="car" route="r_W_straight" depart="136.50" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 137.65s -->
+    <vehicle id="car_00038" type="car" route="r_S_straight" depart="137.65" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 142.58s -->
+    <vehicle id="car_00066" type="car" route="r_E_left" depart="142.58" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 145.69s -->
+    <vehicle id="car_00110" type="car" route="r_W_left" depart="145.69" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 145.79s -->
+    <vehicle id="car_00067" type="car" route="r_E_straight" depart="145.79" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 150.17s -->
+    <vehicle id="car_00068" type="car" route="r_E_right" depart="150.17" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 151.60s -->
+    <vehicle id="car_00014" type="car" route="r_N_straight" depart="151.60" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 159.10s -->
+    <vehicle id="car_00069" type="car" route="r_E_right" depart="159.10" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 161.09s -->
+    <vehicle id="car_00070" type="car" route="r_E_straight" depart="161.09" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 161.81s -->
+    <vehicle id="car_00071" type="car" route="r_E_straight" depart="161.81" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 162.65s -->
+    <vehicle id="car_00111" type="car" route="r_W_straight" depart="162.65" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 163.48s -->
+    <vehicle id="car_00015" type="car" route="r_N_straight" depart="163.48" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 164.94s -->
+    <vehicle id="car_00072" type="car" route="r_E_left" depart="164.94" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 165.09s -->
+    <vehicle id="car_00112" type="car" route="r_W_straight" depart="165.09" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 166.72s -->
+    <vehicle id="car_00113" type="car" route="r_W_left" depart="166.72" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 167.08s -->
+    <vehicle id="car_00039" type="car" route="r_S_left" depart="167.08" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 168.40s -->
+    <vehicle id="car_00040" type="car" route="r_S_left" depart="168.40" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 173.75s -->
+    <vehicle id="car_00114" type="car" route="r_W_straight" depart="173.75" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 175.25s -->
+    <vehicle id="car_00115" type="car" route="r_W_straight" depart="175.25" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 176.77s -->
+    <vehicle id="car_00016" type="car" route="r_N_straight" depart="176.77" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 181.11s -->
+    <vehicle id="car_00017" type="car" route="r_N_left" depart="181.11" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 182.68s -->
+    <vehicle id="car_00073" type="car" route="r_E_straight" depart="182.68" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 191.68s -->
+    <vehicle id="car_00074" type="car" route="r_E_straight" depart="191.68" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 191.99s -->
+    <vehicle id="car_00041" type="car" route="r_S_straight" depart="191.99" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 192.28s -->
+    <vehicle id="car_00075" type="car" route="r_E_right" depart="192.28" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 194.96s -->
+    <vehicle id="car_00018" type="car" route="r_N_straight" depart="194.96" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 196.63s -->
+    <vehicle id="car_00042" type="car" route="r_S_straight" depart="196.63" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 203.00s -->
+    <vehicle id="car_00019" type="car" route="r_N_straight" depart="203.00" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 204.51s -->
+    <vehicle id="car_00076" type="car" route="r_E_straight" depart="204.51" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 205.38s -->
+    <vehicle id="car_00043" type="car" route="r_S_straight" depart="205.38" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 209.43s -->
+    <vehicle id="car_00020" type="car" route="r_N_straight" depart="209.43" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 215.52s -->
+    <vehicle id="car_00116" type="car" route="r_W_left" depart="215.52" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 218.91s -->
+    <vehicle id="car_00021" type="car" route="r_N_straight" depart="218.91" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 220.93s -->
+    <vehicle id="car_00022" type="car" route="r_N_right" depart="220.93" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 224.39s -->
+    <vehicle id="car_00117" type="car" route="r_W_straight" depart="224.39" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 228.17s -->
+    <vehicle id="car_00077" type="car" route="r_E_straight" depart="228.17" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 228.75s -->
+    <vehicle id="car_00078" type="car" route="r_E_left" depart="228.75" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 229.74s -->
+    <vehicle id="car_00079" type="car" route="r_E_right" depart="229.74" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 232.79s -->
+    <vehicle id="car_00044" type="car" route="r_S_right" depart="232.79" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 233.58s -->
+    <vehicle id="car_00080" type="car" route="r_E_straight" depart="233.58" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 235.21s -->
+    <vehicle id="car_00118" type="car" route="r_W_straight" depart="235.21" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 241.74s -->
+    <vehicle id="car_00023" type="car" route="r_N_left" depart="241.74" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 242.13s -->
+    <vehicle id="car_00024" type="car" route="r_N_left" depart="242.13" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 242.82s -->
+    <vehicle id="car_00025" type="car" route="r_N_straight" depart="242.82" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 249.49s -->
+    <vehicle id="car_00081" type="car" route="r_E_straight" depart="249.49" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 250.80s -->
+    <vehicle id="car_00119" type="car" route="r_W_right" depart="250.80" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 252.85s -->
+    <vehicle id="car_00045" type="car" route="r_S_straight" depart="252.85" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 254.24s -->
+    <vehicle id="car_00026" type="car" route="r_N_left" depart="254.24" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 254.60s -->
+    <vehicle id="car_00120" type="car" route="r_W_right" depart="254.60" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 258.40s -->
+    <vehicle id="car_00121" type="car" route="r_W_straight" depart="258.40" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 261.15s -->
+    <vehicle id="car_00082" type="car" route="r_E_straight" depart="261.15" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 261.72s -->
+    <vehicle id="car_00083" type="car" route="r_E_straight" depart="261.72" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 262.75s -->
+    <vehicle id="car_00084" type="car" route="r_E_straight" depart="262.75" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 262.90s -->
+    <vehicle id="car_00046" type="car" route="r_S_right" depart="262.90" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 263.39s -->
+    <vehicle id="car_00085" type="car" route="r_E_left" depart="263.39" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 263.61s -->
+    <vehicle id="car_00086" type="car" route="r_E_left" depart="263.61" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 267.64s -->
+    <vehicle id="car_00027" type="car" route="r_N_straight" depart="267.64" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 273.78s -->
+    <vehicle id="car_00087" type="car" route="r_E_right" depart="273.78" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 274.36s -->
+    <vehicle id="car_00047" type="car" route="r_S_right" depart="274.36" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 276.97s -->
+    <vehicle id="car_00122" type="car" route="r_W_straight" depart="276.97" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 277.90s -->
+    <vehicle id="car_00123" type="car" route="r_W_straight" depart="277.90" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 278.72s -->
+    <vehicle id="car_00088" type="car" route="r_E_straight" depart="278.72" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 282.86s -->
+    <vehicle id="car_00048" type="car" route="r_S_straight" depart="282.86" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 284.08s -->
+    <vehicle id="car_00089" type="car" route="r_E_straight" depart="284.08" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 286.14s -->
+    <vehicle id="car_00090" type="car" route="r_E_straight" depart="286.14" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 287.15s -->
+    <vehicle id="car_00028" type="car" route="r_N_straight" depart="287.15" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 287.19s -->
+    <vehicle id="car_00124" type="car" route="r_W_right" depart="287.19" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 290.60s -->
+    <vehicle id="car_00125" type="car" route="r_W_right" depart="290.60" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 290.69s -->
+    <vehicle id="car_00126" type="car" route="r_W_right" depart="290.69" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 295.58s -->
+    <vehicle id="car_00127" type="car" route="r_W_straight" depart="295.58" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 298.62s -->
+    <vehicle id="car_00128" type="car" route="r_W_straight" depart="298.62" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 299.77s -->
+    <vehicle id="car_00129" type="car" route="r_W_right" depart="299.77" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 300.00s -->
+    <vehicle id="emergency_02_E" type="emergency" route="r_E_straight" depart="300.00" departLane="best" departSpeed="max"/> 
+    <!-- Randomized departure at 300.51s -->
+    <vehicle id="car_00174" type="car" route="r_S_straight" depart="300.51" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 301.06s -->
+    <vehicle id="car_00130" type="car" route="r_N_straight" depart="301.06" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 301.66s -->
+    <vehicle id="car_00193" type="car" route="r_E_left" depart="301.66" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 302.90s -->
+    <vehicle id="car_00131" type="car" route="r_N_right" depart="302.90" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 307.33s -->
+    <vehicle id="car_00194" type="car" route="r_E_straight" depart="307.33" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 308.09s -->
+    <vehicle id="car_00237" type="car" route="r_W_straight" depart="308.09" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 308.13s -->
+    <vehicle id="car_00238" type="car" route="r_W_straight" depart="308.13" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 308.71s -->
+    <vehicle id="car_00239" type="car" route="r_W_right" depart="308.71" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 315.07s -->
+    <vehicle id="car_00195" type="car" route="r_E_right" depart="315.07" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 315.08s -->
+    <vehicle id="car_00240" type="car" route="r_W_straight" depart="315.08" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 320.99s -->
+    <vehicle id="car_00175" type="car" route="r_S_straight" depart="320.99" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 321.85s -->
+    <vehicle id="car_00196" type="car" route="r_E_straight" depart="321.85" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 322.57s -->
+    <vehicle id="car_00132" type="car" route="r_N_right" depart="322.57" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 324.57s -->
+    <vehicle id="car_00241" type="car" route="r_W_left" depart="324.57" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 325.44s -->
+    <vehicle id="car_00197" type="car" route="r_E_right" depart="325.44" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 327.69s -->
+    <vehicle id="car_00133" type="car" route="r_N_right" depart="327.69" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 330.84s -->
+    <vehicle id="car_00134" type="car" route="r_N_right" depart="330.84" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 331.98s -->
+    <vehicle id="car_00198" type="car" route="r_E_left" depart="331.98" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 332.11s -->
+    <vehicle id="car_00135" type="car" route="r_N_right" depart="332.11" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 334.63s -->
+    <vehicle id="car_00136" type="car" route="r_N_straight" depart="334.63" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 338.23s -->
+    <vehicle id="car_00137" type="car" route="r_N_left" depart="338.23" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 338.29s -->
+    <vehicle id="car_00242" type="car" route="r_W_left" depart="338.29" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 340.29s -->
+    <vehicle id="car_00138" type="car" route="r_N_straight" depart="340.29" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 340.71s -->
+    <vehicle id="car_00243" type="car" route="r_W_left" depart="340.71" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 344.43s -->
+    <vehicle id="car_00139" type="car" route="r_N_right" depart="344.43" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 349.51s -->
+    <vehicle id="car_00244" type="car" route="r_W_left" depart="349.51" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 350.91s -->
+    <vehicle id="car_00199" type="car" route="r_E_straight" depart="350.91" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 352.76s -->
+    <vehicle id="car_00200" type="car" route="r_E_straight" depart="352.76" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 358.33s -->
+    <vehicle id="car_00201" type="car" route="r_E_straight" depart="358.33" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 359.74s -->
+    <vehicle id="car_00202" type="car" route="r_E_left" depart="359.74" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 361.08s -->
+    <vehicle id="car_00140" type="car" route="r_N_right" depart="361.08" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 363.02s -->
+    <vehicle id="car_00141" type="car" route="r_N_right" depart="363.02" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 363.50s -->
+    <vehicle id="car_00245" type="car" route="r_W_right" depart="363.50" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 365.82s -->
+    <vehicle id="car_00246" type="car" route="r_W_straight" depart="365.82" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 367.39s -->
+    <vehicle id="car_00203" type="car" route="r_E_left" depart="367.39" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 373.19s -->
+    <vehicle id="car_00204" type="car" route="r_E_straight" depart="373.19" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 373.45s -->
+    <vehicle id="car_00205" type="car" route="r_E_left" depart="373.45" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 374.76s -->
+    <vehicle id="car_00206" type="car" route="r_E_straight" depart="374.76" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 374.86s -->
+    <vehicle id="car_00142" type="car" route="r_N_right" depart="374.86" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 375.68s -->
+    <vehicle id="car_00247" type="car" route="r_W_straight" depart="375.68" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 376.41s -->
+    <vehicle id="car_00176" type="car" route="r_S_straight" depart="376.41" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 378.58s -->
+    <vehicle id="car_00143" type="car" route="r_N_straight" depart="378.58" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 379.19s -->
+    <vehicle id="car_00144" type="car" route="r_N_left" depart="379.19" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 381.70s -->
+    <vehicle id="car_00145" type="car" route="r_N_straight" depart="381.70" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 383.00s -->
+    <vehicle id="car_00146" type="car" route="r_N_right" depart="383.00" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 390.09s -->
+    <vehicle id="car_00177" type="car" route="r_S_straight" depart="390.09" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 392.47s -->
+    <vehicle id="car_00147" type="car" route="r_N_right" depart="392.47" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 394.17s -->
+    <vehicle id="car_00178" type="car" route="r_S_straight" depart="394.17" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 398.05s -->
+    <vehicle id="car_00248" type="car" route="r_W_straight" depart="398.05" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 399.06s -->
+    <vehicle id="car_00179" type="car" route="r_S_straight" depart="399.06" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 400.55s -->
+    <vehicle id="car_00207" type="car" route="r_E_straight" depart="400.55" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 400.84s -->
+    <vehicle id="car_00249" type="car" route="r_W_straight" depart="400.84" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 409.26s -->
+    <vehicle id="car_00180" type="car" route="r_S_right" depart="409.26" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 413.73s -->
+    <vehicle id="car_00250" type="car" route="r_W_left" depart="413.73" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 413.73s -->
+    <vehicle id="car_00251" type="car" route="r_W_straight" depart="413.73" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 415.55s -->
+    <vehicle id="car_00181" type="car" route="r_S_left" depart="415.55" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 418.20s -->
+    <vehicle id="car_00252" type="car" route="r_W_straight" depart="418.20" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 421.29s -->
+    <vehicle id="car_00253" type="car" route="r_W_left" depart="421.29" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 421.91s -->
+    <vehicle id="car_00148" type="car" route="r_N_straight" depart="421.91" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 424.33s -->
+    <vehicle id="car_00208" type="car" route="r_E_straight" depart="424.33" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 427.07s -->
+    <vehicle id="car_00149" type="car" route="r_N_right" depart="427.07" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 427.54s -->
+    <vehicle id="car_00209" type="car" route="r_E_straight" depart="427.54" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 428.30s -->
+    <vehicle id="car_00150" type="car" route="r_N_straight" depart="428.30" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 430.75s -->
+    <vehicle id="car_00254" type="car" route="r_W_left" depart="430.75" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 436.93s -->
+    <vehicle id="car_00210" type="car" route="r_E_straight" depart="436.93" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 438.50s -->
+    <vehicle id="car_00255" type="car" route="r_W_straight" depart="438.50" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 440.21s -->
+    <vehicle id="car_00256" type="car" route="r_W_left" depart="440.21" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 441.95s -->
+    <vehicle id="car_00211" type="car" route="r_E_straight" depart="441.95" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 442.54s -->
+    <vehicle id="car_00212" type="car" route="r_E_straight" depart="442.54" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 446.55s -->
+    <vehicle id="car_00151" type="car" route="r_N_straight" depart="446.55" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 448.31s -->
+    <vehicle id="car_00213" type="car" route="r_E_straight" depart="448.31" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 453.42s -->
+    <vehicle id="car_00182" type="car" route="r_S_right" depart="453.42" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 454.63s -->
+    <vehicle id="car_00214" type="car" route="r_E_left" depart="454.63" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 455.38s -->
+    <vehicle id="car_00215" type="car" route="r_E_left" depart="455.38" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 461.53s -->
+    <vehicle id="car_00183" type="car" route="r_S_left" depart="461.53" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 463.67s -->
+    <vehicle id="car_00152" type="car" route="r_N_left" depart="463.67" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 465.50s -->
+    <vehicle id="car_00153" type="car" route="r_N_straight" depart="465.50" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 465.96s -->
+    <vehicle id="car_00154" type="car" route="r_N_straight" depart="465.96" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 469.31s -->
+    <vehicle id="car_00257" type="car" route="r_W_left" depart="469.31" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 472.97s -->
+    <vehicle id="car_00184" type="car" route="r_S_straight" depart="472.97" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 474.75s -->
+    <vehicle id="car_00155" type="car" route="r_N_straight" depart="474.75" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 478.63s -->
+    <vehicle id="car_00216" type="car" route="r_E_straight" depart="478.63" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 481.44s -->
+    <vehicle id="car_00156" type="car" route="r_N_straight" depart="481.44" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 483.79s -->
+    <vehicle id="car_00217" type="car" route="r_E_straight" depart="483.79" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 486.19s -->
+    <vehicle id="car_00157" type="car" route="r_N_right" depart="486.19" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 486.67s -->
+    <vehicle id="car_00258" type="car" route="r_W_straight" depart="486.67" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 488.92s -->
+    <vehicle id="car_00218" type="car" route="r_E_straight" depart="488.92" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 489.88s -->
+    <vehicle id="car_00219" type="car" route="r_E_straight" depart="489.88" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 490.27s -->
+    <vehicle id="car_00158" type="car" route="r_N_right" depart="490.27" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 491.13s -->
+    <vehicle id="car_00159" type="car" route="r_N_straight" depart="491.13" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 492.82s -->
+    <vehicle id="car_00259" type="car" route="r_W_right" depart="492.82" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 496.81s -->
+    <vehicle id="car_00220" type="car" route="r_E_straight" depart="496.81" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 499.26s -->
+    <vehicle id="car_00185" type="car" route="r_S_straight" depart="499.26" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 500.27s -->
+    <vehicle id="car_00221" type="car" route="r_E_straight" depart="500.27" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 501.18s -->
+    <vehicle id="car_00186" type="car" route="r_S_straight" depart="501.18" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 501.83s -->
+    <vehicle id="car_00222" type="car" route="r_E_right" depart="501.83" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 503.74s -->
+    <vehicle id="car_00260" type="car" route="r_W_right" depart="503.74" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 508.90s -->
+    <vehicle id="car_00223" type="car" route="r_E_straight" depart="508.90" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 512.63s -->
+    <vehicle id="car_00187" type="car" route="r_S_straight" depart="512.63" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 515.28s -->
+    <vehicle id="car_00160" type="car" route="r_N_left" depart="515.28" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 515.82s -->
+    <vehicle id="car_00188" type="car" route="r_S_straight" depart="515.82" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 515.92s -->
+    <vehicle id="car_00189" type="car" route="r_S_straight" depart="515.92" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 522.36s -->
+    <vehicle id="car_00161" type="car" route="r_N_straight" depart="522.36" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 522.58s -->
+    <vehicle id="car_00190" type="car" route="r_S_left" depart="522.58" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 525.28s -->
+    <vehicle id="car_00224" type="car" route="r_E_left" depart="525.28" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 525.33s -->
+    <vehicle id="car_00225" type="car" route="r_E_right" depart="525.33" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 525.60s -->
+    <vehicle id="car_00261" type="car" route="r_W_straight" depart="525.60" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 528.36s -->
+    <vehicle id="car_00262" type="car" route="r_W_straight" depart="528.36" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 531.01s -->
+    <vehicle id="car_00226" type="car" route="r_E_left" depart="531.01" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 531.33s -->
+    <vehicle id="car_00162" type="car" route="r_N_right" depart="531.33" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 534.03s -->
+    <vehicle id="car_00163" type="car" route="r_N_straight" depart="534.03" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 538.80s -->
+    <vehicle id="car_00227" type="car" route="r_E_straight" depart="538.80" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 538.83s -->
+    <vehicle id="car_00164" type="car" route="r_N_right" depart="538.83" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 540.42s -->
+    <vehicle id="car_00228" type="car" route="r_E_straight" depart="540.42" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 545.52s -->
+    <vehicle id="car_00229" type="car" route="r_E_straight" depart="545.52" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 549.57s -->
+    <vehicle id="car_00263" type="car" route="r_W_straight" depart="549.57" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 550.37s -->
+    <vehicle id="car_00165" type="car" route="r_N_straight" depart="550.37" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 553.82s -->
+    <vehicle id="car_00166" type="car" route="r_N_right" depart="553.82" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 554.40s -->
+    <vehicle id="car_00191" type="car" route="r_S_straight" depart="554.40" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 554.49s -->
+    <vehicle id="car_00230" type="car" route="r_E_left" depart="554.49" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 554.91s -->
+    <vehicle id="car_00231" type="car" route="r_E_right" depart="554.91" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 558.20s -->
+    <vehicle id="car_00167" type="car" route="r_N_straight" depart="558.20" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 564.92s -->
+    <vehicle id="car_00168" type="car" route="r_N_right" depart="564.92" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 565.23s -->
+    <vehicle id="car_00169" type="car" route="r_N_straight" depart="565.23" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 567.42s -->
+    <vehicle id="car_00232" type="car" route="r_E_right" depart="567.42" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 569.67s -->
+    <vehicle id="car_00170" type="car" route="r_N_straight" depart="569.67" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 569.69s -->
+    <vehicle id="car_00171" type="car" route="r_N_straight" depart="569.69" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 570.35s -->
+    <vehicle id="car_00233" type="car" route="r_E_straight" depart="570.35" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 571.17s -->
+    <vehicle id="car_00172" type="car" route="r_N_left" depart="571.17" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 571.59s -->
+    <vehicle id="car_00173" type="car" route="r_N_straight" depart="571.59" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 577.66s -->
+    <vehicle id="car_00192" type="car" route="r_S_straight" depart="577.66" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 585.00s -->
+    <vehicle id="car_00234" type="car" route="r_E_left" depart="585.00" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 587.38s -->
+    <vehicle id="car_00235" type="car" route="r_E_straight" depart="587.38" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 596.36s -->
+    <vehicle id="car_00236" type="car" route="r_E_left" depart="596.36" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 600.00s -->
+    <vehicle id="emergency_03_S" type="emergency" route="r_S_left" depart="600.00" departLane="best" departSpeed="max"/> 
+    <!-- Randomized departure at 603.80s -->
+    <vehicle id="car_00264" type="car" route="r_N_straight" depart="603.80" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 604.10s -->
+    <vehicle id="car_00366" type="car" route="r_E_left" depart="604.10" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 604.60s -->
+    <vehicle id="car_00401" type="car" route="r_W_straight" depart="604.60" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 608.66s -->
+    <vehicle id="car_00367" type="car" route="r_E_straight" depart="608.66" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 609.79s -->
+    <vehicle id="car_00314" type="car" route="r_S_straight" depart="609.79" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 612.32s -->
+    <vehicle id="car_00265" type="car" route="r_N_straight" depart="612.32" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 615.48s -->
+    <vehicle id="car_00368" type="car" route="r_E_straight" depart="615.48" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 616.26s -->
+    <vehicle id="car_00369" type="car" route="r_E_left" depart="616.26" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 618.07s -->
+    <vehicle id="car_00315" type="car" route="r_S_left" depart="618.07" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 619.60s -->
+    <vehicle id="car_00316" type="car" route="r_S_straight" depart="619.60" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 620.69s -->
+    <vehicle id="car_00266" type="car" route="r_N_straight" depart="620.69" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 621.35s -->
+    <vehicle id="car_00317" type="car" route="r_S_right" depart="621.35" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 622.45s -->
+    <vehicle id="car_00402" type="car" route="r_W_left" depart="622.45" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 624.09s -->
+    <vehicle id="car_00403" type="car" route="r_W_straight" depart="624.09" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 624.36s -->
+    <vehicle id="car_00318" type="car" route="r_S_right" depart="624.36" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 625.55s -->
+    <vehicle id="car_00319" type="car" route="r_S_straight" depart="625.55" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 629.77s -->
+    <vehicle id="car_00320" type="car" route="r_S_straight" depart="629.77" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 629.91s -->
+    <vehicle id="car_00404" type="car" route="r_W_straight" depart="629.91" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 630.11s -->
+    <vehicle id="car_00405" type="car" route="r_W_straight" depart="630.11" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 634.04s -->
+    <vehicle id="car_00370" type="car" route="r_E_right" depart="634.04" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 634.23s -->
+    <vehicle id="car_00321" type="car" route="r_S_straight" depart="634.23" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 634.43s -->
+    <vehicle id="car_00322" type="car" route="r_S_straight" depart="634.43" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 639.30s -->
+    <vehicle id="car_00371" type="car" route="r_E_straight" depart="639.30" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 642.67s -->
+    <vehicle id="car_00323" type="car" route="r_S_straight" depart="642.67" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 643.25s -->
+    <vehicle id="car_00406" type="car" route="r_W_right" depart="643.25" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 643.39s -->
+    <vehicle id="car_00372" type="car" route="r_E_left" depart="643.39" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 644.70s -->
+    <vehicle id="car_00324" type="car" route="r_S_straight" depart="644.70" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 645.52s -->
+    <vehicle id="car_00325" type="car" route="r_S_straight" depart="645.52" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 645.90s -->
+    <vehicle id="car_00267" type="car" route="r_N_straight" depart="645.90" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 646.19s -->
+    <vehicle id="car_00373" type="car" route="r_E_straight" depart="646.19" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 646.96s -->
+    <vehicle id="car_00326" type="car" route="r_S_straight" depart="646.96" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 652.84s -->
+    <vehicle id="car_00268" type="car" route="r_N_straight" depart="652.84" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 657.18s -->
+    <vehicle id="car_00374" type="car" route="r_E_straight" depart="657.18" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 657.32s -->
+    <vehicle id="car_00269" type="car" route="r_N_left" depart="657.32" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 659.34s -->
+    <vehicle id="car_00327" type="car" route="r_S_right" depart="659.34" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 667.41s -->
+    <vehicle id="car_00375" type="car" route="r_E_left" depart="667.41" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 667.44s -->
+    <vehicle id="car_00328" type="car" route="r_S_left" depart="667.44" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 670.02s -->
+    <vehicle id="car_00329" type="car" route="r_S_left" depart="670.02" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 671.96s -->
+    <vehicle id="car_00330" type="car" route="r_S_straight" depart="671.96" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 672.85s -->
+    <vehicle id="car_00270" type="car" route="r_N_straight" depart="672.85" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 673.65s -->
+    <vehicle id="car_00271" type="car" route="r_N_straight" depart="673.65" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 674.45s -->
+    <vehicle id="car_00331" type="car" route="r_S_straight" depart="674.45" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 675.74s -->
+    <vehicle id="car_00332" type="car" route="r_S_left" depart="675.74" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 677.50s -->
+    <vehicle id="car_00272" type="car" route="r_N_straight" depart="677.50" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 679.36s -->
+    <vehicle id="car_00333" type="car" route="r_S_right" depart="679.36" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 679.39s -->
+    <vehicle id="car_00334" type="car" route="r_S_straight" depart="679.39" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 679.50s -->
+    <vehicle id="car_00407" type="car" route="r_W_left" depart="679.50" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 679.69s -->
+    <vehicle id="car_00335" type="car" route="r_S_straight" depart="679.69" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 680.11s -->
+    <vehicle id="car_00376" type="car" route="r_E_right" depart="680.11" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 683.68s -->
+    <vehicle id="car_00273" type="car" route="r_N_straight" depart="683.68" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 683.89s -->
+    <vehicle id="car_00274" type="car" route="r_N_straight" depart="683.89" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 684.81s -->
+    <vehicle id="car_00336" type="car" route="r_S_left" depart="684.81" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 686.41s -->
+    <vehicle id="car_00377" type="car" route="r_E_straight" depart="686.41" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 686.43s -->
+    <vehicle id="car_00337" type="car" route="r_S_right" depart="686.43" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 687.56s -->
+    <vehicle id="car_00378" type="car" route="r_E_left" depart="687.56" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 689.20s -->
+    <vehicle id="car_00338" type="car" route="r_S_straight" depart="689.20" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 690.47s -->
+    <vehicle id="car_00275" type="car" route="r_N_left" depart="690.47" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 693.22s -->
+    <vehicle id="car_00379" type="car" route="r_E_right" depart="693.22" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 696.69s -->
+    <vehicle id="car_00276" type="car" route="r_N_straight" depart="696.69" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 697.50s -->
+    <vehicle id="car_00277" type="car" route="r_N_straight" depart="697.50" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 698.57s -->
+    <vehicle id="car_00408" type="car" route="r_W_left" depart="698.57" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 699.60s -->
+    <vehicle id="car_00409" type="car" route="r_W_straight" depart="699.60" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 700.92s -->
+    <vehicle id="car_00278" type="car" route="r_N_straight" depart="700.92" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 706.44s -->
+    <vehicle id="car_00279" type="car" route="r_N_right" depart="706.44" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 708.65s -->
+    <vehicle id="car_00280" type="car" route="r_N_straight" depart="708.65" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 714.11s -->
+    <vehicle id="car_00339" type="car" route="r_S_left" depart="714.11" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 719.24s -->
+    <vehicle id="car_00410" type="car" route="r_W_straight" depart="719.24" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 722.39s -->
+    <vehicle id="car_00380" type="car" route="r_E_straight" depart="722.39" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 722.55s -->
+    <vehicle id="car_00340" type="car" route="r_S_straight" depart="722.55" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 724.64s -->
+    <vehicle id="car_00381" type="car" route="r_E_straight" depart="724.64" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 724.85s -->
+    <vehicle id="car_00341" type="car" route="r_S_straight" depart="724.85" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 726.01s -->
+    <vehicle id="car_00281" type="car" route="r_N_straight" depart="726.01" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 728.64s -->
+    <vehicle id="car_00342" type="car" route="r_S_straight" depart="728.64" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 730.05s -->
+    <vehicle id="car_00282" type="car" route="r_N_straight" depart="730.05" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 732.61s -->
+    <vehicle id="car_00382" type="car" route="r_E_straight" depart="732.61" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 735.24s -->
+    <vehicle id="car_00283" type="car" route="r_N_straight" depart="735.24" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 737.03s -->
+    <vehicle id="car_00383" type="car" route="r_E_left" depart="737.03" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 737.92s -->
+    <vehicle id="car_00284" type="car" route="r_N_straight" depart="737.92" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 738.59s -->
+    <vehicle id="car_00384" type="car" route="r_E_straight" depart="738.59" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 739.46s -->
+    <vehicle id="car_00285" type="car" route="r_N_left" depart="739.46" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 740.97s -->
+    <vehicle id="car_00343" type="car" route="r_S_straight" depart="740.97" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 741.66s -->
+    <vehicle id="car_00385" type="car" route="r_E_right" depart="741.66" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 744.75s -->
+    <vehicle id="car_00386" type="car" route="r_E_right" depart="744.75" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 745.41s -->
+    <vehicle id="car_00387" type="car" route="r_E_right" depart="745.41" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 746.26s -->
+    <vehicle id="car_00286" type="car" route="r_N_straight" depart="746.26" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 746.38s -->
+    <vehicle id="car_00411" type="car" route="r_W_straight" depart="746.38" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 747.06s -->
+    <vehicle id="car_00287" type="car" route="r_N_left" depart="747.06" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 747.52s -->
+    <vehicle id="car_00344" type="car" route="r_S_right" depart="747.52" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 748.29s -->
+    <vehicle id="car_00288" type="car" route="r_N_right" depart="748.29" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 749.54s -->
+    <vehicle id="car_00388" type="car" route="r_E_straight" depart="749.54" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 754.98s -->
+    <vehicle id="car_00289" type="car" route="r_N_left" depart="754.98" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 755.53s -->
+    <vehicle id="car_00389" type="car" route="r_E_straight" depart="755.53" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 756.52s -->
+    <vehicle id="car_00290" type="car" route="r_N_straight" depart="756.52" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 759.82s -->
+    <vehicle id="car_00291" type="car" route="r_N_left" depart="759.82" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 760.08s -->
+    <vehicle id="car_00412" type="car" route="r_W_straight" depart="760.08" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 762.30s -->
+    <vehicle id="car_00413" type="car" route="r_W_straight" depart="762.30" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 765.59s -->
+    <vehicle id="car_00345" type="car" route="r_S_straight" depart="765.59" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 766.73s -->
+    <vehicle id="car_00292" type="car" route="r_N_straight" depart="766.73" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 767.42s -->
+    <vehicle id="car_00346" type="car" route="r_S_right" depart="767.42" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 769.77s -->
+    <vehicle id="car_00293" type="car" route="r_N_straight" depart="769.77" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 770.58s -->
+    <vehicle id="car_00347" type="car" route="r_S_right" depart="770.58" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 770.95s -->
+    <vehicle id="car_00294" type="car" route="r_N_left" depart="770.95" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 773.10s -->
+    <vehicle id="car_00348" type="car" route="r_S_straight" depart="773.10" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 776.55s -->
+    <vehicle id="car_00349" type="car" route="r_S_straight" depart="776.55" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 776.93s -->
+    <vehicle id="car_00350" type="car" route="r_S_straight" depart="776.93" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 777.74s -->
+    <vehicle id="car_00295" type="car" route="r_N_straight" depart="777.74" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 778.83s -->
+    <vehicle id="car_00351" type="car" route="r_S_straight" depart="778.83" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 778.84s -->
+    <vehicle id="car_00296" type="car" route="r_N_right" depart="778.84" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 779.81s -->
+    <vehicle id="car_00390" type="car" route="r_E_right" depart="779.81" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 784.77s -->
+    <vehicle id="car_00297" type="car" route="r_N_right" depart="784.77" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 785.23s -->
+    <vehicle id="car_00414" type="car" route="r_W_straight" depart="785.23" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 785.52s -->
+    <vehicle id="car_00352" type="car" route="r_S_straight" depart="785.52" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 786.78s -->
+    <vehicle id="car_00391" type="car" route="r_E_straight" depart="786.78" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 786.97s -->
+    <vehicle id="car_00415" type="car" route="r_W_straight" depart="786.97" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 787.65s -->
+    <vehicle id="car_00353" type="car" route="r_S_straight" depart="787.65" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 788.03s -->
+    <vehicle id="car_00416" type="car" route="r_W_straight" depart="788.03" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 789.00s -->
+    <vehicle id="car_00392" type="car" route="r_E_straight" depart="789.00" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 794.26s -->
+    <vehicle id="car_00298" type="car" route="r_N_straight" depart="794.26" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 794.31s -->
+    <vehicle id="car_00393" type="car" route="r_E_straight" depart="794.31" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 795.13s -->
+    <vehicle id="car_00299" type="car" route="r_N_straight" depart="795.13" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 798.45s -->
+    <vehicle id="car_00300" type="car" route="r_N_straight" depart="798.45" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 800.45s -->
+    <vehicle id="car_00301" type="car" route="r_N_left" depart="800.45" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 802.30s -->
+    <vehicle id="car_00417" type="car" route="r_W_straight" depart="802.30" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 805.27s -->
+    <vehicle id="car_00302" type="car" route="r_N_straight" depart="805.27" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 805.93s -->
+    <vehicle id="car_00354" type="car" route="r_S_straight" depart="805.93" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 806.80s -->
+    <vehicle id="car_00355" type="car" route="r_S_left" depart="806.80" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 809.15s -->
+    <vehicle id="car_00303" type="car" route="r_N_straight" depart="809.15" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 811.62s -->
+    <vehicle id="car_00394" type="car" route="r_E_right" depart="811.62" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 812.93s -->
+    <vehicle id="car_00395" type="car" route="r_E_straight" depart="812.93" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 825.14s -->
+    <vehicle id="car_00304" type="car" route="r_N_straight" depart="825.14" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 828.81s -->
+    <vehicle id="car_00356" type="car" route="r_S_straight" depart="828.81" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 832.38s -->
+    <vehicle id="car_00305" type="car" route="r_N_straight" depart="832.38" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 832.70s -->
+    <vehicle id="car_00357" type="car" route="r_S_left" depart="832.70" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 834.45s -->
+    <vehicle id="car_00418" type="car" route="r_W_straight" depart="834.45" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 837.37s -->
+    <vehicle id="car_00358" type="car" route="r_S_straight" depart="837.37" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 838.86s -->
+    <vehicle id="car_00306" type="car" route="r_N_right" depart="838.86" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 839.79s -->
+    <vehicle id="car_00396" type="car" route="r_E_right" depart="839.79" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 841.16s -->
+    <vehicle id="car_00359" type="car" route="r_S_straight" depart="841.16" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 841.65s -->
+    <vehicle id="car_00307" type="car" route="r_N_left" depart="841.65" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 843.33s -->
+    <vehicle id="car_00360" type="car" route="r_S_straight" depart="843.33" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 847.71s -->
+    <vehicle id="car_00308" type="car" route="r_N_left" depart="847.71" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 849.16s -->
+    <vehicle id="car_00309" type="car" route="r_N_straight" depart="849.16" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 852.41s -->
+    <vehicle id="car_00397" type="car" route="r_E_left" depart="852.41" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 853.50s -->
+    <vehicle id="car_00419" type="car" route="r_W_left" depart="853.50" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 857.87s -->
+    <vehicle id="car_00361" type="car" route="r_S_straight" depart="857.87" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 858.51s -->
+    <vehicle id="car_00362" type="car" route="r_S_left" depart="858.51" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 861.27s -->
+    <vehicle id="car_00420" type="car" route="r_W_straight" depart="861.27" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 864.02s -->
+    <vehicle id="car_00310" type="car" route="r_N_straight" depart="864.02" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 864.25s -->
+    <vehicle id="car_00398" type="car" route="r_E_left" depart="864.25" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 866.22s -->
+    <vehicle id="car_00421" type="car" route="r_W_straight" depart="866.22" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 867.46s -->
+    <vehicle id="car_00311" type="car" route="r_N_straight" depart="867.46" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 872.54s -->
+    <vehicle id="car_00363" type="car" route="r_S_right" depart="872.54" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 873.12s -->
+    <vehicle id="car_00422" type="car" route="r_W_left" depart="873.12" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 875.88s -->
+    <vehicle id="car_00312" type="car" route="r_N_straight" depart="875.88" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 879.79s -->
+    <vehicle id="car_00399" type="car" route="r_E_straight" depart="879.79" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 880.38s -->
+    <vehicle id="car_00313" type="car" route="r_N_straight" depart="880.38" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 884.11s -->
+    <vehicle id="car_00400" type="car" route="r_E_right" depart="884.11" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 884.73s -->
+    <vehicle id="car_00364" type="car" route="r_S_right" depart="884.73" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 886.23s -->
+    <vehicle id="car_00423" type="car" route="r_W_straight" depart="886.23" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 888.02s -->
+    <vehicle id="car_00365" type="car" route="r_S_straight" depart="888.02" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 889.60s -->
+    <vehicle id="car_00424" type="car" route="r_W_left" depart="889.60" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 890.98s -->
+    <vehicle id="car_00425" type="car" route="r_W_straight" depart="890.98" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 900.00s -->
+    <vehicle id="emergency_04_W" type="emergency" route="r_W_right" depart="900.00" departLane="best" departSpeed="max"/> 
+    <!-- Randomized departure at 902.43s -->
+    <vehicle id="car_00426" type="car" route="r_N_left" depart="902.43" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 904.73s -->
+    <vehicle id="car_00495" type="car" route="r_E_straight" depart="904.73" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 906.58s -->
+    <vehicle id="car_00427" type="car" route="r_N_straight" depart="906.58" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 909.34s -->
+    <vehicle id="car_00496" type="car" route="r_E_right" depart="909.34" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 911.16s -->
+    <vehicle id="car_00457" type="car" route="r_S_straight" depart="911.16" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 913.60s -->
+    <vehicle id="car_00458" type="car" route="r_S_straight" depart="913.60" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 914.93s -->
+    <vehicle id="car_00553" type="car" route="r_W_straight" depart="914.93" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 916.43s -->
+    <vehicle id="car_00554" type="car" route="r_W_straight" depart="916.43" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 919.07s -->
+    <vehicle id="car_00497" type="car" route="r_E_straight" depart="919.07" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 922.16s -->
+    <vehicle id="car_00428" type="car" route="r_N_right" depart="922.16" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 922.59s -->
+    <vehicle id="car_00459" type="car" route="r_S_right" depart="922.59" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 924.47s -->
+    <vehicle id="car_00555" type="car" route="r_W_left" depart="924.47" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 927.09s -->
+    <vehicle id="car_00460" type="car" route="r_S_left" depart="927.09" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 927.53s -->
+    <vehicle id="car_00556" type="car" route="r_W_straight" depart="927.53" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 931.99s -->
+    <vehicle id="car_00429" type="car" route="r_N_straight" depart="931.99" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 932.39s -->
+    <vehicle id="car_00498" type="car" route="r_E_right" depart="932.39" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 932.98s -->
+    <vehicle id="car_00499" type="car" route="r_E_straight" depart="932.98" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 933.27s -->
+    <vehicle id="car_00557" type="car" route="r_W_straight" depart="933.27" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 934.09s -->
+    <vehicle id="car_00500" type="car" route="r_E_left" depart="934.09" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 934.32s -->
+    <vehicle id="car_00501" type="car" route="r_E_straight" depart="934.32" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 934.83s -->
+    <vehicle id="car_00461" type="car" route="r_S_straight" depart="934.83" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 935.00s -->
+    <vehicle id="car_00462" type="car" route="r_S_straight" depart="935.00" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 935.99s -->
+    <vehicle id="car_00558" type="car" route="r_W_left" depart="935.99" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 937.08s -->
+    <vehicle id="car_00463" type="car" route="r_S_left" depart="937.08" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 937.86s -->
+    <vehicle id="car_00502" type="car" route="r_E_straight" depart="937.86" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 938.03s -->
+    <vehicle id="car_00503" type="car" route="r_E_straight" depart="938.03" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 938.75s -->
+    <vehicle id="car_00559" type="car" route="r_W_straight" depart="938.75" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 939.54s -->
+    <vehicle id="car_00504" type="car" route="r_E_right" depart="939.54" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 944.50s -->
+    <vehicle id="car_00505" type="car" route="r_E_left" depart="944.50" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 946.67s -->
+    <vehicle id="car_00560" type="car" route="r_W_straight" depart="946.67" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 947.22s -->
+    <vehicle id="car_00561" type="car" route="r_W_straight" depart="947.22" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 961.32s -->
+    <vehicle id="car_00562" type="car" route="r_W_straight" depart="961.32" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 964.67s -->
+    <vehicle id="car_00563" type="car" route="r_W_straight" depart="964.67" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 966.15s -->
+    <vehicle id="car_00564" type="car" route="r_W_straight" depart="966.15" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 966.46s -->
+    <vehicle id="car_00506" type="car" route="r_E_straight" depart="966.46" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 967.68s -->
+    <vehicle id="car_00464" type="car" route="r_S_right" depart="967.68" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 969.90s -->
+    <vehicle id="car_00507" type="car" route="r_E_straight" depart="969.90" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 970.44s -->
+    <vehicle id="car_00465" type="car" route="r_S_left" depart="970.44" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 978.65s -->
+    <vehicle id="car_00466" type="car" route="r_S_right" depart="978.65" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 979.33s -->
+    <vehicle id="car_00467" type="car" route="r_S_left" depart="979.33" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 979.61s -->
+    <vehicle id="car_00508" type="car" route="r_E_straight" depart="979.61" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 983.18s -->
+    <vehicle id="car_00509" type="car" route="r_E_straight" depart="983.18" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 986.29s -->
+    <vehicle id="car_00430" type="car" route="r_N_straight" depart="986.29" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 986.83s -->
+    <vehicle id="car_00565" type="car" route="r_W_left" depart="986.83" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 988.47s -->
+    <vehicle id="car_00510" type="car" route="r_E_left" depart="988.47" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 988.76s -->
+    <vehicle id="car_00431" type="car" route="r_N_straight" depart="988.76" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 989.74s -->
+    <vehicle id="car_00432" type="car" route="r_N_left" depart="989.74" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 990.49s -->
+    <vehicle id="car_00511" type="car" route="r_E_straight" depart="990.49" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 990.63s -->
+    <vehicle id="car_00433" type="car" route="r_N_left" depart="990.63" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 992.52s -->
+    <vehicle id="car_00566" type="car" route="r_W_straight" depart="992.52" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 993.49s -->
+    <vehicle id="car_00567" type="car" route="r_W_straight" depart="993.49" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 996.63s -->
+    <vehicle id="car_00512" type="car" route="r_E_straight" depart="996.63" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 997.31s -->
+    <vehicle id="car_00568" type="car" route="r_W_right" depart="997.31" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 998.40s -->
+    <vehicle id="car_00468" type="car" route="r_S_right" depart="998.40" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1003.55s -->
+    <vehicle id="car_00569" type="car" route="r_W_straight" depart="1003.55" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1007.47s -->
+    <vehicle id="car_00513" type="car" route="r_E_straight" depart="1007.47" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1007.68s -->
+    <vehicle id="car_00434" type="car" route="r_N_left" depart="1007.68" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1008.61s -->
+    <vehicle id="car_00514" type="car" route="r_E_right" depart="1008.61" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1010.57s -->
+    <vehicle id="car_00469" type="car" route="r_S_straight" depart="1010.57" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1011.44s -->
+    <vehicle id="car_00470" type="car" route="r_S_left" depart="1011.44" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1012.85s -->
+    <vehicle id="car_00570" type="car" route="r_W_right" depart="1012.85" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1014.27s -->
+    <vehicle id="car_00515" type="car" route="r_E_straight" depart="1014.27" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1014.30s -->
+    <vehicle id="car_00471" type="car" route="r_S_straight" depart="1014.30" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1014.41s -->
+    <vehicle id="car_00435" type="car" route="r_N_straight" depart="1014.41" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1018.37s -->
+    <vehicle id="car_00472" type="car" route="r_S_straight" depart="1018.37" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1018.74s -->
+    <vehicle id="car_00436" type="car" route="r_N_straight" depart="1018.74" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1019.22s -->
+    <vehicle id="car_00473" type="car" route="r_S_straight" depart="1019.22" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1024.25s -->
+    <vehicle id="car_00571" type="car" route="r_W_straight" depart="1024.25" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1026.28s -->
+    <vehicle id="car_00516" type="car" route="r_E_left" depart="1026.28" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1027.20s -->
+    <vehicle id="car_00572" type="car" route="r_W_left" depart="1027.20" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1027.88s -->
+    <vehicle id="car_00517" type="car" route="r_E_straight" depart="1027.88" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1029.06s -->
+    <vehicle id="car_00518" type="car" route="r_E_right" depart="1029.06" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1029.19s -->
+    <vehicle id="car_00573" type="car" route="r_W_straight" depart="1029.19" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1032.93s -->
+    <vehicle id="car_00574" type="car" route="r_W_straight" depart="1032.93" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1033.06s -->
+    <vehicle id="car_00519" type="car" route="r_E_right" depart="1033.06" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1034.48s -->
+    <vehicle id="car_00520" type="car" route="r_E_straight" depart="1034.48" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1035.60s -->
+    <vehicle id="car_00521" type="car" route="r_E_right" depart="1035.60" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1036.09s -->
+    <vehicle id="car_00575" type="car" route="r_W_straight" depart="1036.09" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1037.05s -->
+    <vehicle id="car_00437" type="car" route="r_N_left" depart="1037.05" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1039.28s -->
+    <vehicle id="car_00474" type="car" route="r_S_straight" depart="1039.28" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1039.57s -->
+    <vehicle id="car_00438" type="car" route="r_N_straight" depart="1039.57" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1040.49s -->
+    <vehicle id="car_00475" type="car" route="r_S_right" depart="1040.49" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1041.44s -->
+    <vehicle id="car_00476" type="car" route="r_S_straight" depart="1041.44" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1049.21s -->
+    <vehicle id="car_00576" type="car" route="r_W_straight" depart="1049.21" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1051.66s -->
+    <vehicle id="car_00522" type="car" route="r_E_straight" depart="1051.66" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1053.70s -->
+    <vehicle id="car_00577" type="car" route="r_W_straight" depart="1053.70" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1058.07s -->
+    <vehicle id="car_00578" type="car" route="r_W_straight" depart="1058.07" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1059.14s -->
+    <vehicle id="car_00579" type="car" route="r_W_right" depart="1059.14" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1059.77s -->
+    <vehicle id="car_00580" type="car" route="r_W_left" depart="1059.77" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1061.26s -->
+    <vehicle id="car_00477" type="car" route="r_S_right" depart="1061.26" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1062.06s -->
+    <vehicle id="car_00523" type="car" route="r_E_straight" depart="1062.06" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1063.97s -->
+    <vehicle id="car_00439" type="car" route="r_N_left" depart="1063.97" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1065.40s -->
+    <vehicle id="car_00524" type="car" route="r_E_straight" depart="1065.40" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1067.19s -->
+    <vehicle id="car_00478" type="car" route="r_S_left" depart="1067.19" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1075.60s -->
+    <vehicle id="car_00525" type="car" route="r_E_straight" depart="1075.60" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1076.65s -->
+    <vehicle id="car_00526" type="car" route="r_E_straight" depart="1076.65" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1077.93s -->
+    <vehicle id="car_00581" type="car" route="r_W_straight" depart="1077.93" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1078.09s -->
+    <vehicle id="car_00527" type="car" route="r_E_straight" depart="1078.09" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1078.79s -->
+    <vehicle id="car_00528" type="car" route="r_E_straight" depart="1078.79" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1078.86s -->
+    <vehicle id="car_00582" type="car" route="r_W_left" depart="1078.86" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1079.21s -->
+    <vehicle id="car_00529" type="car" route="r_E_right" depart="1079.21" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1082.12s -->
+    <vehicle id="car_00583" type="car" route="r_W_straight" depart="1082.12" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1083.02s -->
+    <vehicle id="car_00479" type="car" route="r_S_straight" depart="1083.02" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1084.53s -->
+    <vehicle id="car_00530" type="car" route="r_E_straight" depart="1084.53" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1085.86s -->
+    <vehicle id="car_00480" type="car" route="r_S_straight" depart="1085.86" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1087.29s -->
+    <vehicle id="car_00531" type="car" route="r_E_straight" depart="1087.29" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1090.61s -->
+    <vehicle id="car_00481" type="car" route="r_S_right" depart="1090.61" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1091.56s -->
+    <vehicle id="car_00482" type="car" route="r_S_right" depart="1091.56" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1093.00s -->
+    <vehicle id="car_00532" type="car" route="r_E_straight" depart="1093.00" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1094.29s -->
+    <vehicle id="car_00483" type="car" route="r_S_right" depart="1094.29" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1094.77s -->
+    <vehicle id="car_00484" type="car" route="r_S_straight" depart="1094.77" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1096.41s -->
+    <vehicle id="car_00533" type="car" route="r_E_straight" depart="1096.41" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1097.66s -->
+    <vehicle id="car_00534" type="car" route="r_E_straight" depart="1097.66" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1100.05s -->
+    <vehicle id="car_00440" type="car" route="r_N_straight" depart="1100.05" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1102.32s -->
+    <vehicle id="car_00485" type="car" route="r_S_straight" depart="1102.32" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1102.44s -->
+    <vehicle id="car_00486" type="car" route="r_S_left" depart="1102.44" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1102.89s -->
+    <vehicle id="car_00487" type="car" route="r_S_right" depart="1102.89" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1103.46s -->
+    <vehicle id="car_00584" type="car" route="r_W_left" depart="1103.46" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1107.09s -->
+    <vehicle id="car_00441" type="car" route="r_N_straight" depart="1107.09" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1109.78s -->
+    <vehicle id="car_00442" type="car" route="r_N_straight" depart="1109.78" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1110.32s -->
+    <vehicle id="car_00488" type="car" route="r_S_straight" depart="1110.32" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1113.64s -->
+    <vehicle id="car_00535" type="car" route="r_E_straight" depart="1113.64" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1113.71s -->
+    <vehicle id="car_00536" type="car" route="r_E_straight" depart="1113.71" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1118.17s -->
+    <vehicle id="car_00537" type="car" route="r_E_left" depart="1118.17" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1123.54s -->
+    <vehicle id="car_00443" type="car" route="r_N_right" depart="1123.54" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1124.70s -->
+    <vehicle id="car_00489" type="car" route="r_S_straight" depart="1124.70" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1126.24s -->
+    <vehicle id="car_00490" type="car" route="r_S_right" depart="1126.24" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1126.32s -->
+    <vehicle id="car_00585" type="car" route="r_W_straight" depart="1126.32" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1129.24s -->
+    <vehicle id="car_00586" type="car" route="r_W_straight" depart="1129.24" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1130.20s -->
+    <vehicle id="car_00587" type="car" route="r_W_left" depart="1130.20" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1132.30s -->
+    <vehicle id="car_00538" type="car" route="r_E_left" depart="1132.30" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1133.49s -->
+    <vehicle id="car_00444" type="car" route="r_N_straight" depart="1133.49" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1136.52s -->
+    <vehicle id="car_00539" type="car" route="r_E_left" depart="1136.52" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1136.59s -->
+    <vehicle id="car_00540" type="car" route="r_E_straight" depart="1136.59" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1137.92s -->
+    <vehicle id="car_00541" type="car" route="r_E_left" depart="1137.92" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1139.55s -->
+    <vehicle id="car_00542" type="car" route="r_E_left" depart="1139.55" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1141.26s -->
+    <vehicle id="car_00491" type="car" route="r_S_left" depart="1141.26" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1143.91s -->
+    <vehicle id="car_00543" type="car" route="r_E_left" depart="1143.91" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1149.00s -->
+    <vehicle id="car_00445" type="car" route="r_N_straight" depart="1149.00" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1149.84s -->
+    <vehicle id="car_00446" type="car" route="r_N_straight" depart="1149.84" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1153.71s -->
+    <vehicle id="car_00492" type="car" route="r_S_straight" depart="1153.71" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1154.18s -->
+    <vehicle id="car_00544" type="car" route="r_E_straight" depart="1154.18" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1155.99s -->
+    <vehicle id="car_00447" type="car" route="r_N_left" depart="1155.99" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1159.51s -->
+    <vehicle id="car_00448" type="car" route="r_N_right" depart="1159.51" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1159.64s -->
+    <vehicle id="car_00545" type="car" route="r_E_straight" depart="1159.64" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1159.93s -->
+    <vehicle id="car_00546" type="car" route="r_E_left" depart="1159.93" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1163.30s -->
+    <vehicle id="car_00547" type="car" route="r_E_right" depart="1163.30" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1164.99s -->
+    <vehicle id="car_00588" type="car" route="r_W_straight" depart="1164.99" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1169.66s -->
+    <vehicle id="car_00449" type="car" route="r_N_straight" depart="1169.66" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1169.77s -->
+    <vehicle id="car_00548" type="car" route="r_E_straight" depart="1169.77" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1170.87s -->
+    <vehicle id="car_00450" type="car" route="r_N_straight" depart="1170.87" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1172.62s -->
+    <vehicle id="car_00549" type="car" route="r_E_straight" depart="1172.62" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1173.18s -->
+    <vehicle id="car_00451" type="car" route="r_N_straight" depart="1173.18" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1182.41s -->
+    <vehicle id="car_00589" type="car" route="r_W_right" depart="1182.41" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1182.94s -->
+    <vehicle id="car_00493" type="car" route="r_S_right" depart="1182.94" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1183.56s -->
+    <vehicle id="car_00452" type="car" route="r_N_straight" depart="1183.56" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1183.59s -->
+    <vehicle id="car_00590" type="car" route="r_W_left" depart="1183.59" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1188.60s -->
+    <vehicle id="car_00453" type="car" route="r_N_right" depart="1188.60" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1191.53s -->
+    <vehicle id="car_00591" type="car" route="r_W_straight" depart="1191.53" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1192.07s -->
+    <vehicle id="car_00454" type="car" route="r_N_right" depart="1192.07" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1195.20s -->
+    <vehicle id="car_00550" type="car" route="r_E_straight" depart="1195.20" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1195.32s -->
+    <vehicle id="car_00592" type="car" route="r_W_straight" depart="1195.32" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1196.25s -->
+    <vehicle id="car_00551" type="car" route="r_E_left" depart="1196.25" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1196.29s -->
+    <vehicle id="car_00455" type="car" route="r_N_right" depart="1196.29" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1198.77s -->
+    <vehicle id="car_00494" type="car" route="r_S_straight" depart="1198.77" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1199.57s -->
+    <vehicle id="car_00552" type="car" route="r_E_straight" depart="1199.57" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1199.80s -->
+    <vehicle id="car_00456" type="car" route="r_N_straight" depart="1199.80" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1201.58s -->
+    <vehicle id="car_00668" type="car" route="r_E_straight" depart="1201.58" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1208.46s -->
+    <vehicle id="car_00669" type="car" route="r_E_straight" depart="1208.46" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1211.32s -->
+    <vehicle id="car_00633" type="car" route="r_S_left" depart="1211.32" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1212.57s -->
+    <vehicle id="car_00702" type="car" route="r_W_straight" depart="1212.57" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1213.14s -->
+    <vehicle id="car_00703" type="car" route="r_W_right" depart="1213.14" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1214.32s -->
+    <vehicle id="car_00670" type="car" route="r_E_straight" depart="1214.32" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1215.98s -->
+    <vehicle id="car_00671" type="car" route="r_E_straight" depart="1215.98" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1216.85s -->
+    <vehicle id="car_00593" type="car" route="r_N_straight" depart="1216.85" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1217.07s -->
+    <vehicle id="car_00594" type="car" route="r_N_right" depart="1217.07" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1218.56s -->
+    <vehicle id="car_00595" type="car" route="r_N_straight" depart="1218.56" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1218.93s -->
+    <vehicle id="car_00704" type="car" route="r_W_left" depart="1218.93" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1220.49s -->
+    <vehicle id="car_00596" type="car" route="r_N_left" depart="1220.49" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1223.02s -->
+    <vehicle id="car_00597" type="car" route="r_N_straight" depart="1223.02" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1223.15s -->
+    <vehicle id="car_00634" type="car" route="r_S_straight" depart="1223.15" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1223.77s -->
+    <vehicle id="car_00672" type="car" route="r_E_straight" depart="1223.77" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1230.34s -->
+    <vehicle id="car_00635" type="car" route="r_S_straight" depart="1230.34" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1233.26s -->
+    <vehicle id="car_00673" type="car" route="r_E_left" depart="1233.26" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1233.35s -->
+    <vehicle id="car_00674" type="car" route="r_E_straight" depart="1233.35" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1237.34s -->
+    <vehicle id="car_00705" type="car" route="r_W_straight" depart="1237.34" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1239.31s -->
+    <vehicle id="car_00636" type="car" route="r_S_straight" depart="1239.31" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1241.27s -->
+    <vehicle id="car_00637" type="car" route="r_S_right" depart="1241.27" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1241.28s -->
+    <vehicle id="car_00675" type="car" route="r_E_straight" depart="1241.28" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1241.64s -->
+    <vehicle id="car_00676" type="car" route="r_E_left" depart="1241.64" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1245.26s -->
+    <vehicle id="car_00598" type="car" route="r_N_straight" depart="1245.26" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1245.29s -->
+    <vehicle id="car_00599" type="car" route="r_N_straight" depart="1245.29" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1248.67s -->
+    <vehicle id="car_00638" type="car" route="r_S_straight" depart="1248.67" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1249.66s -->
+    <vehicle id="car_00639" type="car" route="r_S_right" depart="1249.66" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1253.14s -->
+    <vehicle id="car_00600" type="car" route="r_N_straight" depart="1253.14" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1254.08s -->
+    <vehicle id="car_00640" type="car" route="r_S_straight" depart="1254.08" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1257.33s -->
+    <vehicle id="car_00706" type="car" route="r_W_left" depart="1257.33" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1259.84s -->
+    <vehicle id="car_00707" type="car" route="r_W_right" depart="1259.84" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1264.26s -->
+    <vehicle id="car_00641" type="car" route="r_S_right" depart="1264.26" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1267.96s -->
+    <vehicle id="car_00642" type="car" route="r_S_right" depart="1267.96" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1270.73s -->
+    <vehicle id="car_00677" type="car" route="r_E_straight" depart="1270.73" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1271.26s -->
+    <vehicle id="car_00643" type="car" route="r_S_straight" depart="1271.26" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1275.99s -->
+    <vehicle id="car_00708" type="car" route="r_W_straight" depart="1275.99" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1276.77s -->
+    <vehicle id="car_00678" type="car" route="r_E_right" depart="1276.77" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1282.40s -->
+    <vehicle id="car_00601" type="car" route="r_N_straight" depart="1282.40" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1285.48s -->
+    <vehicle id="car_00644" type="car" route="r_S_straight" depart="1285.48" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1286.06s -->
+    <vehicle id="car_00679" type="car" route="r_E_straight" depart="1286.06" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1286.43s -->
+    <vehicle id="car_00680" type="car" route="r_E_straight" depart="1286.43" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1288.03s -->
+    <vehicle id="car_00709" type="car" route="r_W_straight" depart="1288.03" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1290.34s -->
+    <vehicle id="car_00681" type="car" route="r_E_straight" depart="1290.34" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1290.84s -->
+    <vehicle id="car_00602" type="car" route="r_N_straight" depart="1290.84" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1293.12s -->
+    <vehicle id="car_00603" type="car" route="r_N_straight" depart="1293.12" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1296.45s -->
+    <vehicle id="car_00604" type="car" route="r_N_straight" depart="1296.45" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1299.57s -->
+    <vehicle id="car_00710" type="car" route="r_W_straight" depart="1299.57" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1301.03s -->
+    <vehicle id="car_00645" type="car" route="r_S_straight" depart="1301.03" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1307.09s -->
+    <vehicle id="car_00711" type="car" route="r_W_left" depart="1307.09" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1308.54s -->
+    <vehicle id="car_00646" type="car" route="r_S_straight" depart="1308.54" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1308.78s -->
+    <vehicle id="car_00647" type="car" route="r_S_right" depart="1308.78" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1310.40s -->
+    <vehicle id="car_00712" type="car" route="r_W_straight" depart="1310.40" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1312.47s -->
+    <vehicle id="car_00682" type="car" route="r_E_right" depart="1312.47" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1313.01s -->
+    <vehicle id="car_00648" type="car" route="r_S_right" depart="1313.01" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1315.99s -->
+    <vehicle id="car_00713" type="car" route="r_W_left" depart="1315.99" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1323.25s -->
+    <vehicle id="car_00649" type="car" route="r_S_right" depart="1323.25" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1325.94s -->
+    <vehicle id="car_00683" type="car" route="r_E_straight" depart="1325.94" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1327.02s -->
+    <vehicle id="car_00650" type="car" route="r_S_straight" depart="1327.02" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1331.30s -->
+    <vehicle id="car_00651" type="car" route="r_S_straight" depart="1331.30" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1332.66s -->
+    <vehicle id="car_00605" type="car" route="r_N_straight" depart="1332.66" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1333.26s -->
+    <vehicle id="car_00652" type="car" route="r_S_left" depart="1333.26" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1334.58s -->
+    <vehicle id="car_00684" type="car" route="r_E_straight" depart="1334.58" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1334.67s -->
+    <vehicle id="car_00606" type="car" route="r_N_straight" depart="1334.67" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1334.92s -->
+    <vehicle id="car_00607" type="car" route="r_N_straight" depart="1334.92" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1335.57s -->
+    <vehicle id="car_00608" type="car" route="r_N_straight" depart="1335.57" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1337.13s -->
+    <vehicle id="car_00685" type="car" route="r_E_straight" depart="1337.13" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1337.30s -->
+    <vehicle id="car_00714" type="car" route="r_W_straight" depart="1337.30" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1338.81s -->
+    <vehicle id="car_00609" type="car" route="r_N_left" depart="1338.81" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1342.68s -->
+    <vehicle id="car_00610" type="car" route="r_N_left" depart="1342.68" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1345.88s -->
+    <vehicle id="car_00653" type="car" route="r_S_right" depart="1345.88" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1348.23s -->
+    <vehicle id="car_00611" type="car" route="r_N_straight" depart="1348.23" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1348.86s -->
+    <vehicle id="car_00715" type="car" route="r_W_left" depart="1348.86" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1349.25s -->
+    <vehicle id="car_00716" type="car" route="r_W_straight" depart="1349.25" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1350.60s -->
+    <vehicle id="car_00686" type="car" route="r_E_left" depart="1350.60" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1352.12s -->
+    <vehicle id="car_00612" type="car" route="r_N_straight" depart="1352.12" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1352.20s -->
+    <vehicle id="car_00613" type="car" route="r_N_left" depart="1352.20" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1354.61s -->
+    <vehicle id="car_00717" type="car" route="r_W_straight" depart="1354.61" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1357.91s -->
+    <vehicle id="car_00654" type="car" route="r_S_straight" depart="1357.91" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1358.33s -->
+    <vehicle id="car_00687" type="car" route="r_E_right" depart="1358.33" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1362.90s -->
+    <vehicle id="car_00718" type="car" route="r_W_right" depart="1362.90" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1364.64s -->
+    <vehicle id="car_00688" type="car" route="r_E_straight" depart="1364.64" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1366.29s -->
+    <vehicle id="car_00614" type="car" route="r_N_straight" depart="1366.29" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1369.34s -->
+    <vehicle id="car_00615" type="car" route="r_N_left" depart="1369.34" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1379.02s -->
+    <vehicle id="car_00689" type="car" route="r_E_straight" depart="1379.02" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1384.50s -->
+    <vehicle id="car_00616" type="car" route="r_N_left" depart="1384.50" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1387.35s -->
+    <vehicle id="car_00617" type="car" route="r_N_right" depart="1387.35" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1388.16s -->
+    <vehicle id="car_00618" type="car" route="r_N_right" depart="1388.16" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1389.51s -->
+    <vehicle id="car_00719" type="car" route="r_W_straight" depart="1389.51" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1390.58s -->
+    <vehicle id="car_00619" type="car" route="r_N_straight" depart="1390.58" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1393.80s -->
+    <vehicle id="car_00655" type="car" route="r_S_straight" depart="1393.80" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1394.98s -->
+    <vehicle id="car_00690" type="car" route="r_E_left" depart="1394.98" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1395.54s -->
+    <vehicle id="car_00620" type="car" route="r_N_straight" depart="1395.54" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1396.65s -->
+    <vehicle id="car_00621" type="car" route="r_N_straight" depart="1396.65" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1402.90s -->
+    <vehicle id="car_00656" type="car" route="r_S_right" depart="1402.90" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1405.62s -->
+    <vehicle id="car_00657" type="car" route="r_S_right" depart="1405.62" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1408.61s -->
+    <vehicle id="car_00720" type="car" route="r_W_right" depart="1408.61" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1408.81s -->
+    <vehicle id="car_00691" type="car" route="r_E_straight" depart="1408.81" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1411.65s -->
+    <vehicle id="car_00692" type="car" route="r_E_left" depart="1411.65" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1418.16s -->
+    <vehicle id="car_00693" type="car" route="r_E_left" depart="1418.16" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1421.63s -->
+    <vehicle id="car_00658" type="car" route="r_S_straight" depart="1421.63" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1422.98s -->
+    <vehicle id="car_00721" type="car" route="r_W_straight" depart="1422.98" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1425.98s -->
+    <vehicle id="car_00722" type="car" route="r_W_right" depart="1425.98" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1426.33s -->
+    <vehicle id="car_00622" type="car" route="r_N_straight" depart="1426.33" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1427.96s -->
+    <vehicle id="car_00623" type="car" route="r_N_right" depart="1427.96" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1429.88s -->
+    <vehicle id="car_00659" type="car" route="r_S_left" depart="1429.88" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1431.25s -->
+    <vehicle id="car_00660" type="car" route="r_S_straight" depart="1431.25" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1431.32s -->
+    <vehicle id="car_00661" type="car" route="r_S_right" depart="1431.32" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1431.85s -->
+    <vehicle id="car_00624" type="car" route="r_N_left" depart="1431.85" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1432.85s -->
+    <vehicle id="car_00723" type="car" route="r_W_right" depart="1432.85" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1434.24s -->
+    <vehicle id="car_00724" type="car" route="r_W_straight" depart="1434.24" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1437.41s -->
+    <vehicle id="car_00694" type="car" route="r_E_left" depart="1437.41" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1437.54s -->
+    <vehicle id="car_00625" type="car" route="r_N_straight" depart="1437.54" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1438.16s -->
+    <vehicle id="car_00695" type="car" route="r_E_left" depart="1438.16" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1442.71s -->
+    <vehicle id="car_00662" type="car" route="r_S_straight" depart="1442.71" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1442.94s -->
+    <vehicle id="car_00626" type="car" route="r_N_straight" depart="1442.94" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1443.44s -->
+    <vehicle id="car_00725" type="car" route="r_W_left" depart="1443.44" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1448.92s -->
+    <vehicle id="car_00696" type="car" route="r_E_straight" depart="1448.92" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1449.40s -->
+    <vehicle id="car_00663" type="car" route="r_S_straight" depart="1449.40" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1449.50s -->
+    <vehicle id="car_00627" type="car" route="r_N_right" depart="1449.50" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1450.48s -->
+    <vehicle id="car_00697" type="car" route="r_E_straight" depart="1450.48" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1450.53s -->
+    <vehicle id="car_00664" type="car" route="r_S_right" depart="1450.53" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1451.74s -->
+    <vehicle id="car_00698" type="car" route="r_E_straight" depart="1451.74" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1453.32s -->
+    <vehicle id="car_00665" type="car" route="r_S_straight" depart="1453.32" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1456.58s -->
+    <vehicle id="car_00628" type="car" route="r_N_straight" depart="1456.58" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1459.27s -->
+    <vehicle id="car_00629" type="car" route="r_N_straight" depart="1459.27" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1459.27s -->
+    <vehicle id="car_00630" type="car" route="r_N_left" depart="1459.27" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1459.73s -->
+    <vehicle id="car_00726" type="car" route="r_W_straight" depart="1459.73" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1465.10s -->
+    <vehicle id="car_00666" type="car" route="r_S_straight" depart="1465.10" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1466.84s -->
+    <vehicle id="car_00727" type="car" route="r_W_right" depart="1466.84" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1468.38s -->
+    <vehicle id="car_00728" type="car" route="r_W_left" depart="1468.38" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1468.75s -->
+    <vehicle id="car_00631" type="car" route="r_N_right" depart="1468.75" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1471.54s -->
+    <vehicle id="car_00699" type="car" route="r_E_right" depart="1471.54" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1477.24s -->
+    <vehicle id="car_00632" type="car" route="r_N_left" depart="1477.24" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1477.28s -->
+    <vehicle id="car_00729" type="car" route="r_W_right" depart="1477.28" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1479.24s -->
+    <vehicle id="car_00700" type="car" route="r_E_straight" depart="1479.24" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1480.00s -->
+    <vehicle id="car_00730" type="car" route="r_W_straight" depart="1480.00" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1484.29s -->
+    <vehicle id="car_00667" type="car" route="r_S_straight" depart="1484.29" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1492.11s -->
+    <vehicle id="car_00731" type="car" route="r_W_left" depart="1492.11" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1496.73s -->
+    <vehicle id="car_00732" type="car" route="r_W_left" depart="1496.73" departLane="best" departSpeed="max"/>
+    <!-- Randomized departure at 1498.35s -->
+    <vehicle id="car_00701" type="car" route="r_E_left" depart="1498.35" departLane="best" departSpeed="max"/>
+</routes>
